@@ -1,0 +1,21 @@
+{
+  "name": "maintenance-triage",
+  "version": "1.0.0",
+  "description": "Classify, prioritize and route rental maintenance requests, with a deterministic safety layer and an eval set.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "eval": "node scripts/eval.js --mode rules",
+    "eval:llm": "node scripts/eval.js --mode llm",
+    "triage": "node scripts/triage-cli.js",
+    "serve": "npx --yes http-server -c-1 -p 8080 ."
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0",
+    "zod": "^4.6.7"
+  }
+}

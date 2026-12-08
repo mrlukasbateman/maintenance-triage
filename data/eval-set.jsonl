@@ -1,0 +1,40 @@
+{"id":1,"text":"Kitchen tap has been dripping for a week, not urgent, just annoying.","trade":"plumbing","urgency":"routine"}
+{"id":2,"text":"There is water pouring through my bathroom ceiling from the unit above!!","trade":"plumbing","urgency":"emergency"}
+{"id":3,"text":"I smell gas near the stove when I walk in the kitchen.","trade":"hvac","urgency":"emergency"}
+{"id":4,"text":"No hot water since this morning. Cold showers only.","trade":"plumbing","urgency":"urgent"}
+{"id":5,"text":"Furnace stopped working last night and it's -25 outside, the kids are freezing","trade":"hvac","urgency":"emergency"}
+{"id":6,"text":"Our only toilet won't flush, it keeps running and the water level is low","trade":"plumbing","urgency":"urgent"}
+{"id":7,"text":"Fridge isn't cold anymore, food is starting to go bad","trade":"appliance","urgency":"urgent"}
+{"id":8,"text":"Dishwasher leaves dishes dirty and smells a bit. Can someone look when convenient?","trade":"appliance","urgency":"routine"}
+{"id":9,"text":"Saw a mouse run behind the stove last night and droppings in the pantry","trade":"pest","urgency":"routine"}
+{"id":10,"text":"We have bed bugs. Bites every morning and found them in the mattress seams.","trade":"pest","urgency":"urgent"}
+{"id":11,"text":"Someone broke into my unit while I was at work, the door frame is split and it won't lock","trade":"locks_security","urgency":"emergency"}
+{"id":12,"text":"I lost my key fob for the front entrance, how do I get a new one?","trade":"locks_security","urgency":"routine"}
+{"id":13,"text":"Locked out of my apartment, phone is at 5%","trade":"locks_security","urgency":"urgent"}
+{"id":14,"text":"The outlet in the bedroom sparked when I plugged in my lamp and now there's a burning smell","trade":"electrical","urgency":"emergency"}
+{"id":15,"text":"Light switch in the hallway doesn't do anything. Bulb is new.","trade":"electrical","urgency":"routine"}
+{"id":16,"text":"The breaker keeps tripping whenever I run the microwave and kettle together","trade":"electrical","urgency":"urgent"}
+{"id":17,"text":"Power is out in my unit but the neighbours have power","trade":"electrical","urgency":"emergency"}
+{"id":18,"text":"Eavestrough over the back door is hanging loose and dripping onto the steps","trade":"exterior","urgency":"routine"}
+{"id":19,"text":"The back stairs are a sheet of ice, someone is going to fall","trade":"exterior","urgency":"urgent"}
+{"id":20,"text":"Bedroom window cracked after the hail storm, cold air coming in","trade":"exterior","urgency":"urgent"}
+{"id":21,"text":"Closet door came off its track","trade":"general","urgency":"routine"}
+{"id":22,"text":"Smoke alarm keeps chirping every 30 seconds even after I changed the battery","trade":"general","urgency":"urgent"}
+{"id":23,"text":"Carbon monoxide detector is going off and won't stop","trade":"hvac","urgency":"emergency"}
+{"id":24,"text":"Sewage is coming up through the basement floor drain","trade":"plumbing","urgency":"emergency"}
+{"id":25,"text":"Bathroom sink drains really slowly","trade":"plumbing","urgency":"routine"}
+{"id":26,"text":"Stove's front left burner won't light. The other three are fine.","trade":"appliance","urgency":"routine"}
+{"id":27,"text":"The oven is not working at all, no heat, nothing","trade":"appliance","urgency":"urgent"}
+{"id":28,"text":"Thermostat display is blank but the heat still seems to come on","trade":"hvac","urgency":"routine"}
+{"id":29,"text":"It's really hot in the unit in July and the AC unit is blowing warm air","trade":"hvac","urgency":"routine"}
+{"id":30,"text":"There's a wasp nest by the balcony door, I'm allergic","trade":"pest","urgency":"urgent"}
+{"id":31,"text":"Some of the floor tiles in the entry are cracked and loose","trade":"general","urgency":"routine"}
+{"id":32,"text":"Washing machine is leaking water all over the laundry room floor, I turned it off","trade":"appliance","urgency":"urgent"}
+{"id":33,"text":"Mold growing on the bathroom ceiling, it keeps coming back","trade":"general","urgency":"urgent"}
+{"id":34,"text":"The building buzzer doesn't ring my unit so I can't let guests in","trade":"locks_security","urgency":"urgent"}
+{"id":35,"text":"Hole in the drywall behind the bedroom door from the doorknob","trade":"general","urgency":"routine"}
+{"id":36,"text":"Pipe under the kitchen sink burst, water everywhere, I can't find the shut off","trade":"plumbing","urgency":"emergency"}
+{"id":37,"text":"Blinds in the living room are broken, one slat hanging","trade":"general","urgency":"routine"}
+{"id":38,"text":"Fence panel blew down in the wind, dog could get out","trade":"exterior","urgency":"urgent"}
+{"id":39,"text":"Can you check the heat? Baseboard heaters in the kids room aren't working and it's freezing in here","trade":"hvac","urgency":"emergency"}
+{"id":40,"text":"hi, the garburator is jammed and humming","trade":"appliance","urgency":"routine"}

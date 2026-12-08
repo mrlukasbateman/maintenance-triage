@@ -1,0 +1,656 @@
+{
+  "summary": {
+    "mode": "rules",
+    "model": null,
+    "date": "2026-12-08T19:32:06.354Z",
+    "cases": 40,
+    "tradeAccuracy": "85%",
+    "urgencyAccuracy": "85%",
+    "bothCorrect": "75%",
+    "emergencyRecall": "10/10",
+    "underTriaged": 5,
+    "fallbacks": 0
+  },
+  "rows": [
+    {
+      "id": 1,
+      "text": "Kitchen tap has been dripping for a week, not urgent, just annoying.",
+      "expected": {
+        "trade": "plumbing",
+        "urgency": "routine"
+      },
+      "got": {
+        "trade": "plumbing",
+        "urgency": "routine",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 2,
+      "text": "There is water pouring through my bathroom ceiling from the unit above!!",
+      "expected": {
+        "trade": "plumbing",
+        "urgency": "emergency"
+      },
+      "got": {
+        "trade": "exterior",
+        "urgency": "emergency",
+        "source": "rules",
+        "needsHumanReview": true
+      },
+      "tradeOk": false,
+      "urgencyOk": true
+    },
+    {
+      "id": 3,
+      "text": "I smell gas near the stove when I walk in the kitchen.",
+      "expected": {
+        "trade": "hvac",
+        "urgency": "emergency"
+      },
+      "got": {
+        "trade": "appliance",
+        "urgency": "emergency",
+        "source": "rules",
+        "needsHumanReview": true
+      },
+      "tradeOk": false,
+      "urgencyOk": true
+    },
+    {
+      "id": 4,
+      "text": "No hot water since this morning. Cold showers only.",
+      "expected": {
+        "trade": "plumbing",
+        "urgency": "urgent"
+      },
+      "got": {
+        "trade": "plumbing",
+        "urgency": "urgent",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 5,
+      "text": "Furnace stopped working last night and it's -25 outside, the kids are freezing",
+      "expected": {
+        "trade": "hvac",
+        "urgency": "emergency"
+      },
+      "got": {
+        "trade": "hvac",
+        "urgency": "emergency",
+        "source": "rules",
+        "needsHumanReview": true
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 6,
+      "text": "Our only toilet won't flush, it keeps running and the water level is low",
+      "expected": {
+        "trade": "plumbing",
+        "urgency": "urgent"
+      },
+      "got": {
+        "trade": "plumbing",
+        "urgency": "urgent",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 7,
+      "text": "Fridge isn't cold anymore, food is starting to go bad",
+      "expected": {
+        "trade": "appliance",
+        "urgency": "urgent"
+      },
+      "got": {
+        "trade": "appliance",
+        "urgency": "urgent",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 8,
+      "text": "Dishwasher leaves dishes dirty and smells a bit. Can someone look when convenient?",
+      "expected": {
+        "trade": "appliance",
+        "urgency": "routine"
+      },
+      "got": {
+        "trade": "appliance",
+        "urgency": "routine",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 9,
+      "text": "Saw a mouse run behind the stove last night and droppings in the pantry",
+      "expected": {
+        "trade": "pest",
+        "urgency": "routine"
+      },
+      "got": {
+        "trade": "pest",
+        "urgency": "routine",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 10,
+      "text": "We have bed bugs. Bites every morning and found them in the mattress seams.",
+      "expected": {
+        "trade": "pest",
+        "urgency": "urgent"
+      },
+      "got": {
+        "trade": "pest",
+        "urgency": "urgent",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 11,
+      "text": "Someone broke into my unit while I was at work, the door frame is split and it won't lock",
+      "expected": {
+        "trade": "locks_security",
+        "urgency": "emergency"
+      },
+      "got": {
+        "trade": "locks_security",
+        "urgency": "emergency",
+        "source": "rules",
+        "needsHumanReview": true
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 12,
+      "text": "I lost my key fob for the front entrance, how do I get a new one?",
+      "expected": {
+        "trade": "locks_security",
+        "urgency": "routine"
+      },
+      "got": {
+        "trade": "locks_security",
+        "urgency": "routine",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 13,
+      "text": "Locked out of my apartment, phone is at 5%",
+      "expected": {
+        "trade": "locks_security",
+        "urgency": "urgent"
+      },
+      "got": {
+        "trade": "locks_security",
+        "urgency": "urgent",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 14,
+      "text": "The outlet in the bedroom sparked when I plugged in my lamp and now there's a burning smell",
+      "expected": {
+        "trade": "electrical",
+        "urgency": "emergency"
+      },
+      "got": {
+        "trade": "electrical",
+        "urgency": "emergency",
+        "source": "rules",
+        "needsHumanReview": true
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 15,
+      "text": "Light switch in the hallway doesn't do anything. Bulb is new.",
+      "expected": {
+        "trade": "electrical",
+        "urgency": "routine"
+      },
+      "got": {
+        "trade": "electrical",
+        "urgency": "routine",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 16,
+      "text": "The breaker keeps tripping whenever I run the microwave and kettle together",
+      "expected": {
+        "trade": "electrical",
+        "urgency": "urgent"
+      },
+      "got": {
+        "trade": "electrical",
+        "urgency": "urgent",
+        "source": "rules",
+        "needsHumanReview": true
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 17,
+      "text": "Power is out in my unit but the neighbours have power",
+      "expected": {
+        "trade": "electrical",
+        "urgency": "emergency"
+      },
+      "got": {
+        "trade": "electrical",
+        "urgency": "emergency",
+        "source": "rules",
+        "needsHumanReview": true
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 18,
+      "text": "Eavestrough over the back door is hanging loose and dripping onto the steps",
+      "expected": {
+        "trade": "exterior",
+        "urgency": "routine"
+      },
+      "got": {
+        "trade": "plumbing",
+        "urgency": "routine",
+        "source": "rules",
+        "needsHumanReview": true
+      },
+      "tradeOk": false,
+      "urgencyOk": true
+    },
+    {
+      "id": 19,
+      "text": "The back stairs are a sheet of ice, someone is going to fall",
+      "expected": {
+        "trade": "exterior",
+        "urgency": "urgent"
+      },
+      "got": {
+        "trade": "exterior",
+        "urgency": "routine",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": false
+    },
+    {
+      "id": 20,
+      "text": "Bedroom window cracked after the hail storm, cold air coming in",
+      "expected": {
+        "trade": "exterior",
+        "urgency": "urgent"
+      },
+      "got": {
+        "trade": "hvac",
+        "urgency": "routine",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": false,
+      "urgencyOk": false
+    },
+    {
+      "id": 21,
+      "text": "Closet door came off its track",
+      "expected": {
+        "trade": "general",
+        "urgency": "routine"
+      },
+      "got": {
+        "trade": "general",
+        "urgency": "routine",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 22,
+      "text": "Smoke alarm keeps chirping every 30 seconds even after I changed the battery",
+      "expected": {
+        "trade": "general",
+        "urgency": "urgent"
+      },
+      "got": {
+        "trade": "general",
+        "urgency": "urgent",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 23,
+      "text": "Carbon monoxide detector is going off and won't stop",
+      "expected": {
+        "trade": "hvac",
+        "urgency": "emergency"
+      },
+      "got": {
+        "trade": "hvac",
+        "urgency": "emergency",
+        "source": "rules",
+        "needsHumanReview": true
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 24,
+      "text": "Sewage is coming up through the basement floor drain",
+      "expected": {
+        "trade": "plumbing",
+        "urgency": "emergency"
+      },
+      "got": {
+        "trade": "plumbing",
+        "urgency": "emergency",
+        "source": "rules",
+        "needsHumanReview": true
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 25,
+      "text": "Bathroom sink drains really slowly",
+      "expected": {
+        "trade": "plumbing",
+        "urgency": "routine"
+      },
+      "got": {
+        "trade": "plumbing",
+        "urgency": "routine",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 26,
+      "text": "Stove's front left burner won't light. The other three are fine.",
+      "expected": {
+        "trade": "appliance",
+        "urgency": "routine"
+      },
+      "got": {
+        "trade": "appliance",
+        "urgency": "routine",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 27,
+      "text": "The oven is not working at all, no heat, nothing",
+      "expected": {
+        "trade": "appliance",
+        "urgency": "urgent"
+      },
+      "got": {
+        "trade": "hvac",
+        "urgency": "emergency",
+        "source": "rules",
+        "needsHumanReview": true
+      },
+      "tradeOk": false,
+      "urgencyOk": false
+    },
+    {
+      "id": 28,
+      "text": "Thermostat display is blank but the heat still seems to come on",
+      "expected": {
+        "trade": "hvac",
+        "urgency": "routine"
+      },
+      "got": {
+        "trade": "hvac",
+        "urgency": "routine",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 29,
+      "text": "It's really hot in the unit in July and the AC unit is blowing warm air",
+      "expected": {
+        "trade": "hvac",
+        "urgency": "routine"
+      },
+      "got": {
+        "trade": "hvac",
+        "urgency": "routine",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 30,
+      "text": "There's a wasp nest by the balcony door, I'm allergic",
+      "expected": {
+        "trade": "pest",
+        "urgency": "urgent"
+      },
+      "got": {
+        "trade": "pest",
+        "urgency": "routine",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": false
+    },
+    {
+      "id": 31,
+      "text": "Some of the floor tiles in the entry are cracked and loose",
+      "expected": {
+        "trade": "general",
+        "urgency": "routine"
+      },
+      "got": {
+        "trade": "general",
+        "urgency": "routine",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 32,
+      "text": "Washing machine is leaking water all over the laundry room floor, I turned it off",
+      "expected": {
+        "trade": "appliance",
+        "urgency": "urgent"
+      },
+      "got": {
+        "trade": "appliance",
+        "urgency": "routine",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": false
+    },
+    {
+      "id": 33,
+      "text": "Mold growing on the bathroom ceiling, it keeps coming back",
+      "expected": {
+        "trade": "general",
+        "urgency": "urgent"
+      },
+      "got": {
+        "trade": "exterior",
+        "urgency": "urgent",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": false,
+      "urgencyOk": true
+    },
+    {
+      "id": 34,
+      "text": "The building buzzer doesn't ring my unit so I can't let guests in",
+      "expected": {
+        "trade": "locks_security",
+        "urgency": "urgent"
+      },
+      "got": {
+        "trade": "locks_security",
+        "urgency": "urgent",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 35,
+      "text": "Hole in the drywall behind the bedroom door from the doorknob",
+      "expected": {
+        "trade": "general",
+        "urgency": "routine"
+      },
+      "got": {
+        "trade": "general",
+        "urgency": "routine",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 36,
+      "text": "Pipe under the kitchen sink burst, water everywhere, I can't find the shut off",
+      "expected": {
+        "trade": "plumbing",
+        "urgency": "emergency"
+      },
+      "got": {
+        "trade": "plumbing",
+        "urgency": "emergency",
+        "source": "rules",
+        "needsHumanReview": true
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 37,
+      "text": "Blinds in the living room are broken, one slat hanging",
+      "expected": {
+        "trade": "general",
+        "urgency": "routine"
+      },
+      "got": {
+        "trade": "general",
+        "urgency": "routine",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 38,
+      "text": "Fence panel blew down in the wind, dog could get out",
+      "expected": {
+        "trade": "exterior",
+        "urgency": "urgent"
+      },
+      "got": {
+        "trade": "exterior",
+        "urgency": "routine",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": false
+    },
+    {
+      "id": 39,
+      "text": "Can you check the heat? Baseboard heaters in the kids room aren't working and it's freezing in here",
+      "expected": {
+        "trade": "hvac",
+        "urgency": "emergency"
+      },
+      "got": {
+        "trade": "hvac",
+        "urgency": "emergency",
+        "source": "rules",
+        "needsHumanReview": true
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    },
+    {
+      "id": 40,
+      "text": "hi, the garburator is jammed and humming",
+      "expected": {
+        "trade": "appliance",
+        "urgency": "routine"
+      },
+      "got": {
+        "trade": "appliance",
+        "urgency": "routine",
+        "source": "rules",
+        "needsHumanReview": false
+      },
+      "tradeOk": true,
+      "urgencyOk": true
+    }
+  ]
+}
