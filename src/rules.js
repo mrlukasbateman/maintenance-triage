@@ -16,7 +16,7 @@ const TRADE_KEYWORDS = {
 const URGENT_KEYWORDS = [
   'no hot water', 'only toilet', 'toilet overflow', 'overflowing', "won't flush", 'not flushing', 'fridge not cooling', 'fridge stopped', "fridge isn't cold", 'refrigerator stopped', 'freezer stopped',
   'locked out', 'lockout', 'broken window', 'window broke', 'smoke alarm', 'smoke detector', 'beeping', 'leaking through the ceiling', 'water coming through', 'mold', 'no water', 'bed bugs', 'bedbugs',
-  'stove not working', "stove won't", 'oven not working', 'buzzer', 'intercom', 'entry door', 'ice on the stairs', 'icy stairs', 'outlet sparking', 'half the outlets', 'breaker keeps',
+  'stove not working', "stove won't", 'oven not working', 'oven is not working', 'stove is not working', 'buzzer', 'intercom', 'entry door', 'ice on the stairs', 'icy stairs', 'outlet sparking', 'half the outlets', 'breaker keeps',
 ];
 
 function count(text, phrase) {
@@ -33,7 +33,10 @@ export function classifyRules(text) {
     // longer phrases are more specific, so they weigh more
     scores[trade] = words.reduce((s, w) => s + count(t, w) * (w.includes(' ') ? 2 : 1), 0);
   }
-  const ranked = Object.entries(scores).sort((a, b) => b[1] - a[1]);
+  // A named appliance is more specific than the bare word "heat", so on a tie
+  // the appliance wins (e.g. "oven ... no heat" is an appliance job).
+  const tieBreak = (a, b) => (a === 'appliance' && b === 'hvac' ? -1 : a === 'hvac' && b === 'appliance' ? 1 : 0);
+  const ranked = Object.entries(scores).sort((a, b) => b[1] - a[1] || tieBreak(a[0], b[0]));
   const [topTrade, topScore] = ranked[0];
   const second = ranked[1][1];
   const trade = topScore === 0 ? 'general' : topTrade;

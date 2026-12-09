@@ -18,11 +18,16 @@ const PROPERTY_EMERGENCY = [
 
 const NO_HEAT = /\b(no heat|heat(ing)? (is )?(not working|isn'?t working|out|off|broken)|furnace (is )?(not working|isn'?t working|out|off|broken|died|stopped)|freezing in here|house is freezing|boiler (is )?(out|broken|not working))\b/i;
 
+// "No heat" from an appliance (oven, dryer) is not a heating failure, unless
+// the text also names the building's heating system.
+const APPLIANCE = /\b(oven|stove|range|dryer|microwave|dishwasher|kettle|toaster)\b/i;
+const HEATING_SYSTEM = /\b(furnace|boiler|radiator|baseboard|thermostat|heating|house|apartment|unit|suite)\b/i;
+
 export function safetyCheck(text, { month, heatingSeasonMonths }) {
   const flags = [];
   for (const r of LIFE_SAFETY) if (r.re.test(text)) flags.push({ level: 'life_safety', reason: r.reason, advice: r.advice });
   for (const r of PROPERTY_EMERGENCY) if (r.re.test(text)) flags.push({ level: 'emergency', reason: r.reason });
-  if (NO_HEAT.test(text)) {
+  if (NO_HEAT.test(text) && !(APPLIANCE.test(text) && !HEATING_SYSTEM.test(text))) {
     if (heatingSeasonMonths.includes(month)) flags.push({ level: 'emergency', reason: 'No heat during heating season' });
     else flags.push({ level: 'urgent', reason: 'No heat outside heating season' });
   }

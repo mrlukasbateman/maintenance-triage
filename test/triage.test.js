@@ -78,3 +78,10 @@ test('safetyCheck finds sewage backup phrased several ways', () => {
     assert.ok(safetyCheck(s, { month: 1, heatingSeasonMonths: [1] }).length > 0, s);
   }
 });
+
+test('oven with "no heat" is not a heating emergency', () => {
+  const flags = safetyCheck('The oven is not working at all, no heat, nothing', { month: 1, heatingSeasonMonths: [1] });
+  assert.equal(flags.length, 0);
+  const real = safetyCheck('No heat in the apartment and the stove is cold too', { month: 1, heatingSeasonMonths: [1] });
+  assert.equal(real[0].level, 'emergency');
+});

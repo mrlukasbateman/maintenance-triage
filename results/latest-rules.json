@@ -2,11 +2,11 @@
   "summary": {
     "mode": "rules",
     "model": null,
-    "date": "2026-12-08T19:32:06.354Z",
+    "date": "2026-12-09T02:21:43.418Z",
     "cases": 40,
-    "tradeAccuracy": "85%",
-    "urgencyAccuracy": "85%",
-    "bothCorrect": "75%",
+    "tradeAccuracy": "88%",
+    "urgencyAccuracy": "88%",
+    "bothCorrect": "78%",
     "emergencyRecall": "10/10",
     "underTriaged": 5,
     "fallbacks": 0
@@ -436,13 +436,13 @@
         "urgency": "urgent"
       },
       "got": {
-        "trade": "hvac",
-        "urgency": "emergency",
+        "trade": "appliance",
+        "urgency": "urgent",
         "source": "rules",
         "needsHumanReview": true
       },
-      "tradeOk": false,
-      "urgencyOk": false
+      "tradeOk": true,
+      "urgencyOk": true
     },
     {
       "id": 28,
