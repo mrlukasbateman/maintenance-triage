@@ -45,13 +45,13 @@ Rules baseline, 40 cases (`npm run eval`):
 
 The baseline's misses are the interesting part: "the back stairs are a sheet of ice", "wasp nest, I'm allergic", "fence blew down, dog could get out". These are cases where the urgency is in the *consequence*, not the keywords. That gap is what the AI classifier is for, and the Claude column gets filled in once I run `npm run eval:llm` and commit the results.
 
-Honest note: the safety rules were written before the eval. The eval then caught one miss ("Sewage *is* coming up through the floor drain"), and I widened that pattern. A later review caught a false alarm: "the oven is not working, no heat" was flagged as a no-heat *heating* emergency. The no-heat rule now ignores appliance-only messages, and there's a test for it. Both fixes were made against this same set, so the baseline numbers are a little flattering. A held-out set of new cases is the next step, so the rules aren't only tested against requests I've already seen.
+Honest note: the safety rules were written before the eval. The eval then caught one miss ("Sewage *is* coming up through the floor drain"), and I widened that pattern. A later review caught a false alarm: "the oven is not working, no heat" was flagged as a no-heat *heating* emergency. The no-heat rule now ignores appliance-only messages, and there's a test for it. The same review found that "the pipe under the sink burst" (with words between *pipe* and *burst*) slipped past the flooding rule. That pattern is widened and tested too. These fixes were made against this same set, so the baseline numbers are a little flattering. A held-out set of new cases is the next step, so the rules aren't only tested against requests I've already seen.
 
 ## Run it
 
 ```bash
 npm install
-npm test                 # 13 unit tests
+npm test                 # 14 unit tests
 npm run eval             # rules baseline, free
 npm run triage -- "The kitchen sink is leaking under the cabinet"
 ```

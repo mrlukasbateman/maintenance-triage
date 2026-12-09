@@ -9,7 +9,7 @@ const LIFE_SAFETY = [
 ];
 
 const PROPERTY_EMERGENCY = [
-  { re: /\b(flood(ed|ing)?|water (is )?(pouring|gushing|everywhere)|burst (pipe|line)|pipe (burst|broke))\b/i, reason: 'Active flooding' },
+  { re: /\b(flood(ed|ing)?|water (is )?(pouring|gushing|everywhere)|burst (pipe|line)|(pipe|water line|supply line)s?\b[^.!?]{0,40}?\b(burst|broke|split|exploded))\b/i, reason: 'Active flooding' },
   { re: /\b(sewage|sewer)( water)? (is |was )?(back(ing|ed)? ?up|coming (up|out|in)|overflow(ing)?)|backed[- ]up sewer/i, reason: 'Sewage backup' },
   { re: /\b(no (power|electricity)|power is out|lost power)\b/i, reason: 'Loss of power' },
   { re: /\b(can'?t lock|won'?t lock|door (won'?t|will not) (close|lock)|broken into|break[- ]?in|forced entry)\b/i, reason: 'Unit cannot be secured' },
