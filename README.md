@@ -4,7 +4,7 @@ Tenants send maintenance requests as free text: "water coming through the ceilin
 
 **Live demo:** https://mrlukasbateman.github.io/maintenance-triage/ (runs in your browser; nothing is sent anywhere)
 
-> Built with Claude Code, directed by me. I wrote the spec, the safety rules, the routing policy and the eval cases, and reviewed every change. Synthetic data only.
+> Built by Claude Code at my direction. Synthetic data only.
 
 ## What it does
 
